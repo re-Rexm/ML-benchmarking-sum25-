@@ -1,0 +1,70 @@
+With PCA
+ISOLET
+HLDA mean acc: 0.0508 ± 0.0084
+MMDA: error MEX file
+WHMMDA: Disciplined convex programming error: Invalid constraint: {complex affine} >= {real affine}
+SDA mean acc: 0.8951 ± 0.0113
+ALLDA mean acc: 0.8642 ± 0.0149
+
+USPS
+HLDA mean acc: 0.8487 ± 0.0190
+MMDA mean acc: 0.9210 ± 0.0037
+WHMMDA mean acc: 0.8031 ± 0.0158
+SDA mean acc: 0.8965 ± 0.0037
+ALLDA mean acc: 0.8734 ± 0.0053
+
+MNIST
+HLDA mean acc: 0.7518 ± 0.0082
+MMDA: error MEX file
+WHMMDA: Disciplined convex programming error: Invalid constraint: {complex affine} >= {real affine}
+SDA: 
+ALLDA mean acc: 0.7394 ± 0.0116
+
+MSRA25
+HLDA mean acc: 0.6038 ± 0.0447
+MMDA mean acc: 0.9989 ± 0.0013
+WHMMDA: Disciplined convex programming error: Invalid constraint: {complex affine} >= {real affine}
+SDA mean acc: 0.9994 ± 0.0007
+ALLDA mean acc: 0.9984 ± 0.0019
+
+COIL20
+HLDA mean acc: 0.3675 ± 0.0222
+MMDA: error MEX file
+WHMMDA: Disciplined convex programming error: Invalid constraint: {complex affine} >= {real affine}
+SDA mean acc: 0.9605 ± 0.0072
+ALLDA mean acc: 0.9499 ± 0.0105
+
+ORL
+HLDA mean acc: 0.0960 ± 0.0263
+MMDA: running in loki mmda
+WHMMDA: Disciplined convex programming error: Invalid constraint: {complex affine} >= {real affine}
+SDA mean acc: 0.6747 ± 0.0383
+ALLDA : Error
+
+###############################
+
+Without PCA
+ISOLET
+SDA mean acc: 0.9038 ± 0.0089
+ALLDA : Error
+
+USPS
+HLDA mean acc: 0.8307 ± 0.0132
+SDA mean acc: 0.9022 ± 0.0043 (47.5hr run time)
+ALLDA mean acc: 0.8535 ± 0.0060
+
+MNIST
+HLDA mean acc: 0.3205 ± 0.0145
+SDA: MATLAB crash
+ALLDA: Warning: Matrix is singular to working precision, then crash
+
+MSRA25
+HLDA mean acc: 0.2449 ± 0.0295
+SDA mean acc: 0.9998 ± 0.0004
+ALLDA mean acc: 0.9986 ± 0.0011
+
+COIL20
+ALLDA: Warning: Matrix is singular to working precision, then crash
+
+ORL
+ALLDA: Error
